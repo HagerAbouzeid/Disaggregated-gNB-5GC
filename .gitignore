@@ -1,0 +1,10 @@
+*.bak
+core/open5gs-core/hnet/
+terraform.tfstate
+terraform.tfstate.backup
+.terraform/
+
+# Generated Terraform cache and state
+**/.terraform/
+*.tfstate
+*.tfstate.*
