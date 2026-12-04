@@ -5,6 +5,6 @@ RUN git clone --depth 1 -b v3.2.6 https://github.com/aligungr/UERANSIM /ueransim
 
 FROM ubuntu:22.04
 ENV DEBIAN_FRONTEND=noninteractive
-RUN apt-get update && apt-get install -y libsctp1 iproute2 iputils-ping curl \
+RUN apt-get update && apt-get install -y libsctp1 iproute2 iputils-ping curl iperf3 \
     && rm -rf /var/lib/apt/lists/*
 COPY --from=build /ueransim/build /ueransim/build
